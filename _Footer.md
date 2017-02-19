@@ -1,1 +1,1 @@
- ©[VMWed](www.vmwed.com/sb/) Last Update 2017-02-19
+ ©[VMWed](http://www.vmwed.com/sb/) Last Update 2017-02-19
